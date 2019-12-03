@@ -1,6 +1,2 @@
-## overview
-
-TODO
-
 ## nightly builds
 Builds of GDL from master branch of GitHub repository are available (both 64-bit and 32-bit builds, both Debug and Release confirgurations) on the Appveyor platform at: https://ci.appveyor.com/project/slayoo/gdl/branch/master (click on a selected job, then go to ```Artifacts``` tab and download ```gdl_build.zip``` file)
