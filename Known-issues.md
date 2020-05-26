@@ -1,0 +1,1 @@
+- old GCC. It is still possible to compile GDL 1.0 versions with old GC 4.8 versions (e.g. gcc version 4.8.4 (Ubuntu 4.8.4-2ubuntu1~14.04.4)  but it may give troubles on few numerics.
