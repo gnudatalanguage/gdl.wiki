@@ -13,14 +13,14 @@ Currently, there are three different types of builds:
 To compile GDL locally, follow the below steps:
 1. Download and install MSYS2, and run bash.
 2. Set environment variables.
-```
+```shell
 $ export ROOT_DIR=/path/to/store/everything
 $ export Platform=x86_64 # or 'i686' for 32 bit build
 $ export DEPS=full-msmpi # or 'full' or 'mini'
 $ export Configuration=Release # or 'Debug'
 ```
 2. Install packages to compile GDL.
-```
+```shell
 $ pacman -S mingw-w64-${Platform}-toolchain mingw-w64-${Platform}-cmake mingw-w64-${Platform}-nsis zip unzip tar zstd make git
 ```
 3. cd to `ROOT_DIR` and clone GDL.
