@@ -24,7 +24,7 @@ $ export Configuration=Release # or 'Debug'
 $ pacman -S mingw-w64-${Platform}-toolchain mingw-w64-${Platform}-cmake mingw-w64-${Platform}-nsis zip unzip tar zstd make git
 ```
 3. cd to `ROOT_DIR` and clone GDL.
-```
+```shell
 $ cd $ROOT_DIR
 $ git clone https://github.com/gnudatalanguage/gdl
 ```
