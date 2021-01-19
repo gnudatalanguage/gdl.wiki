@@ -1,8 +1,9 @@
-## nightly builds
-Builds of GDL from master branch of GitHub repository are available (both 64-bit and 32-bit builds, both Debug and Release configurations) on the Appveyor platform at: https://ci.appveyor.com/project/slayoo/gdl/branch/master (click on a selected job, then go to ```Artifacts``` tab and download ```gdl_build.zip``` file)
+## Nightly builds
+Builds of GDL from the master branch of GitHub repository are available (both 64-bit and 32-bit builds, both Debug and Release configurations) on the Github Actions page, at https://github.com/gnudatalanguage/gdl/actions (click on a workflow result, then download ```GDL``` or ```GDL Installer```)
 
-After unzipping it, you can run _rungdl.bat_ in install/ (double-click)
+The easiest way to get GDL running is via ```GDL Installer```. It will install GDL on your machine automatically. For 64 bit builds, you can also choose whether to install ```GDL Workbench```, an Eclipse-based IDE for GDL.
 
-**Any help will be appreciated that permit to create a valid GDL installer on windows** (environmant variables, path etc).
-
-Also, the latest build may not contain _gdl.exe_ . This because the unsupervised build has failed. Please report. Usually a previous build (see [history](https://ci.appveyor.com/project/slayoo/gdl/history) ) is OK. 
+Currently, there are three different types of builds:
+- mini: only includes mandatory libraries to run GDL.
+- full: includes all optional libraries except MPI.
+- full-msmpi: includes all optional libraries + MPI. This requires Microsoft MPI pre-installed (https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi).
