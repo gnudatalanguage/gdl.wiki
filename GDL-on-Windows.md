@@ -40,6 +40,7 @@ $ gdl/.ci/build_gdl_windows.msys check
 ```
 4. (Optional) package GDL into zip and NSIS installer:
 ```shell
+$ export GDLDE_VERSION=untagged-6774c6ca2a5e657f4ac6 # replace this with any newer release
 $ gdl/.ci/build_gdl_windows.msys pack
 $ ls package # packages will be here
 ```
