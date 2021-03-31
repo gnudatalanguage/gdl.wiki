@@ -2,7 +2,7 @@
 
 GDL is available from:
 - [Homebrew](https://brew.sh/): known as gnudatalanguage (brew install gnudatalanguage) : **OBSOLETE Version**
-- [Macports](https://www.macports.org/): known as gnudatalanguage, version 0.9.9 **2 years OLD!**
+- [Macports](https://www.macports.org/): known as gnudatalanguage, version 0.9.9 [**2 years OLD!**](https://github.com/gnudatalanguage/gdl/issues/604#issuecomment-803452695)
 - [Fink](http://finkproject.org/pdb/package.php/gdl): known as gdl, version 0.9.9 **2 years OLD!**
 
 THESE VERSIONS ARE WAAAAY OBSOLETE. This warning will disappear when the above distributions will be in sync. 
