@@ -15,14 +15,15 @@ Currently, there are three different types of builds:
 
 ## Compilation
 
+
 To compile GDL locally, follow the below steps:
-1. Download and install MSYS2, and run bash.
+1. Download and install [MSYS2](https://www.msys2.org/).  When complete, run "MSYS MinGW 64-bit" from Start menu.
 2. Set environment variables.
 ```shell
 $ export ROOT_DIR=/path/to/store/everything
 $ export Platform=x86_64 # or 'i686' for 32 bit build
 $ export DEPS=full-msmpi # or 'full' or 'mini'
-$ export Configuration=Release # or 'Debug'
+$ export Configuration=Release # or 'Debug'. linking of GDL in 'Debug' is *extremely slow* 
 ```
 2. Install packages to compile GDL.
 ```shell
@@ -35,17 +36,18 @@ $ git clone https://github.com/gnudatalanguage/gdl
 ```
 2. Build GDL:
 ```shell
-$ gdl/.ci/build_gdl_windows.msys prep # download external libararies
-$ gdl/.ci/build_gdl_windows.msys build # build GDL
+$ gdl/.ci/build_gdl.sh prep # download external libararies
+$ gdl/.ci/build_gdl.sh build # build GDL
 $ ls install # compiled results will be here
 ```
 3. (Optional) run tests:
 ```shell
-$ gdl/.ci/build_gdl_windows.msys check
+$ gdl/.ci/build_gdl.sh check
 ```
 4. (Optional) package GDL into zip and NSIS installer:
 ```shell
-$ export GDLDE_VERSION=untagged-6774c6ca2a5e657f4ac6 # replace this with any newer release
-$ gdl/.ci/build_gdl_windows.msys pack
+$ export GDLDE_VERSION=v1.0.0 # replace this with any newer release
+$ gdl/.ci/build_gdl.sh pack
 $ ls package # packages will be here
 ```
+It is recommended to use `gdl/.ci/build_gdl.sh build` (instead of just "make") anytime you download a new version of GDL sources, as the script adds magic of its own.
