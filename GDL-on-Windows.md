@@ -1,5 +1,7 @@
 ## Download Binaries
 
+- Weekly builds (currently unstable)
+  - https://github.com/gnudatalanguage/gdl/releases/tag/weekly-release
 - Nightly builds (see also `Nightly builds` section below)
   - https://github.com/gnudatalanguage/gdl/actions (click on a workflow result, then 'ARTIFACTS' section, and download ```GDL``` or ```GDL Installer```)
 
