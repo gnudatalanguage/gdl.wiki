@@ -8,7 +8,7 @@ GDL is available from:
 BUT THESE VERSIONS ARE WAAAAY OBSOLETE. This warning will disappear when the above distributions will be in sync. 
 
 At the moment, you can
-- download the unstable weekly build binaries, see #957
+- download the unstable weekly build binaries from https://github.com/gnudatalanguage/gdl/releases/tag/weekly-release, also see #957
 - download the gdl code, and run gdl/.ci/build_gdl.sh . `build_gdl.sh prep` will installe the required libraries, `build_gdl.sh build` will build gdl in `build` and install it in `install`. This is the simplest way.
 
 - rebuild GDL using fresh libraries from your favorite brew/fink... , the GDL current sources, and cmake. "Compilation notes" below may help you.
