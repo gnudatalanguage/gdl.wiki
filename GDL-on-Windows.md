@@ -1,22 +1,20 @@
 ## Download Binaries
 
-- Weekly builds (currently unstable)
+- Weekly builds (unstable, released every Wednesday)
   - https://github.com/gnudatalanguage/gdl/releases/tag/weekly-release
-- Nightly builds (see also `Nightly builds` section below)
-  - https://github.com/gnudatalanguage/gdl/actions (click on a workflow result, then 'ARTIFACTS' section, and download ```GDL``` or ```GDL Installer```)
-
-## Nightly builds
-Builds of GDL from the master branch of GitHub repository are available (both 64-bit and 32-bit builds, both Debug and Release configurations) on the Github Actions page, at https://github.com/gnudatalanguage/gdl/actions.
 
 The easiest way to get GDL running is via ```GDL Installer```. It will install GDL on your machine automatically. For 64 bit builds, you can also choose whether to install ```GDL Workbench```, an Eclipse-based IDE for GDL (for more information, visit https://github.com/gnudatalanguage/gdlde).
 
 Currently, there are three different types of builds:
 - mini: only includes mandatory libraries to run GDL.
 - full: includes all optional libraries except MPI.
-- full-msmpi: includes all optional libraries + MPI. This requires Microsoft MPI pre-installed (https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi).
+- full-msmpi: includes all optional libraries + MPI. This requires Microsoft MPI pre-installed (https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi). This version of GDL is slightly slow at startup due to the initialization of MPI.
+
+## Automatic CI builds
+
+In addition to the weekly builds, automatic CI builds of GDL from the master branch of GitHub repository are also available (both 64-bit and 32-bit builds, both Debug and Release configurations) on the Github Actions page, at https://github.com/gnudatalanguage/gdl/actions.
 
 ## Compilation
-
 
 To compile GDL locally, follow the below steps:
 1. Download and install [MSYS2](https://www.msys2.org/).  When complete, run "MSYS MinGW 64-bit" from Start menu.
