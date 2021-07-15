@@ -22,6 +22,16 @@ At the moment, you can
 
 This script is very frequently tested on OSX 10.14.6 and 11.3. Brew may have side effects (updates are frequent and quite long, may have conflict if machine with multi-users, projects asking for login/pass). Usually just reading the messages, using 'brew doctor', passing when login/pass should be enough.
 
+A summary working on up-to-date 10.14.6 & 11.3, assuming : Xcode up-to-date, you are sudo for Brew : 
+```
+brew install git
+brew install cmake
+git clone https://github.com/gnudatalanguage/gdl
+cd gdl
+bash .ci/build_gdl.sh prep
+bash .ci/build_gdl.sh build
+```
+
 *or* `Way 2`
 
 - rebuild GDL using fresh libraries from your favorite brew/fink... , the GDL current sources, and cmake. "Compilation notes" below may help you.
