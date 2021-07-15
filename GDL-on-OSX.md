@@ -14,6 +14,7 @@ At the moment, you can
 
 *or* `Way 1`
 
+0. de-activate any conda (miniconda, anaconda) related env.
 1. [install Homebrew using the one-liner command](https://docs.brew.sh/Installation) 
 1. Using Brew, install the required libraries (cmake, g++ ...). 
 1. Download the gdl code, and run gdl/.ci/build_gdl.sh 2 times:
