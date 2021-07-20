@@ -1,8 +1,8 @@
 
 [Packages](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/##packages)
 [Compilation](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/##Compilation)
-[script build_gdl.sh](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/###script)
-[cmake](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/###cmake)
+[script build_gdl.sh](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/#script)
+[cmake](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/#cmake)
 
 ## packages:
 
