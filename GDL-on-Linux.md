@@ -1,8 +1,8 @@
 
 [Packages](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/##packages)
 [Compilation](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/##Compilation)
-[script build_gdl.sh](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/#script)
-[cmake](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/#cmake)
+[script build_gdl.sh](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/###script)
+[cmake](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/###cmake)
 
 ## packages:
 
@@ -56,6 +56,7 @@ bash .ci/build_gdl.sh build
 This efficient and simple way was successfully tested on : Ubuntu 16.04 LTS, 18.04 LTS, 20.04 LTS; Debian 9, 10, Sid; Fedora 28
 
 ### cmake:
+
 *or, traditional way*,`Way 2` using CMake :
 
 - GDL is written in such a way you can compile it fully in user space, without being _root_, as long as all the mandatory packages (-dev/-devel) are around. If some packages are missing or outdated (e.g. Eigen3), yes, you can use a version in your user space, giving the path as a parameter to CMake (e.g. -DEIGEN3DIR=/path/to/local/Eigen3) 
