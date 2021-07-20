@@ -1,6 +1,6 @@
 
 [Packages](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/##packages)
-[Compilation](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/##Compilatin)
+[Compilation](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/##Compilation)
 [script build_gdl.sh](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/#script)
 [cmake](https://github.com/gnudatalanguage/gdl/wiki/GDL-on-Linux/#cmake)
 
@@ -27,12 +27,12 @@ SO THESE VERSIONS ARE (MOSTLY) OBSOLETE. This warning will disappear when the ab
 At the moment, you can
 -  download the unstable weekly build binaries from https://github.com/gnudatalanguage/gdl/releases/tag/weekly-release, also see [#957](https://github.com/gnudatalanguage/gdl/pull/957)
 
-## Compilation 
+## Compilation:
 *or* you can compile the code
 
 Two mains paths : 
 
-### script 
+### script:
 `Way 1` using the script `.ci/build_gdl.sh` (assuming you can be _sudo_)
 
  -  Assuming you already have a [c++ compiler](https://github.com/gnudatalanguage/gdl/wiki/C----Compilers) , Cmake (version > 3.2), curl or wget, git
@@ -55,7 +55,7 @@ bash .ci/build_gdl.sh build
 
 This efficient and simple way was successfully tested on : Ubuntu 16.04 LTS, 18.04 LTS, 20.04 LTS; Debian 9, 10, Sid; Fedora 28
 
-### cmake 
+### cmake:
 *or, traditional way*,`Way 2` using CMake :
 
 - GDL is written in such a way you can compile it fully in user space, without being _root_, as long as all the mandatory packages (-dev/-devel) are around. If some packages are missing or outdated (e.g. Eigen3), yes, you can use a version in your user space, giving the path as a parameter to CMake (e.g. -DEIGEN3DIR=/path/to/local/Eigen3) 
