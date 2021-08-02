@@ -39,6 +39,7 @@ $ git clone https://github.com/gnudatalanguage/gdl
 $ gdl/scripts/build_gdl.sh prep # download external libararies
 $ gdl/scripts/build_gdl.sh configure # run CMake to prepare the make file
 $ gdl/scripts/build_gdl.sh build # build GDL
+$ gdl/scripts/build_gdl.sh install # install GDL
 $ ls install # compiled results will be here
 ```
 3. (Optional) run tests:
