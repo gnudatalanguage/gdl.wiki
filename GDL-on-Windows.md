@@ -27,7 +27,7 @@ $ export Configuration=Release # or 'Debug'. linking of GDL in 'Debug' is *extre
 ```
 2. Install packages to compile GDL.
 ```shell
-$ pacman -S mingw-w64-${Platform}-toolchain mingw-w64-${Platform}-cmake mingw-w64-${Platform}-nsis zip unzip tar zstd make git
+$ pacman -S mingw-w64-${Platform}-toolchain mingw-w64-${Platform}-cmake mingw-w64-${Platform}-nsis zip unzip tar zstd git base-devel
 ```
 3. cd to `ROOT_DIR` and clone GDL.
 ```shell
