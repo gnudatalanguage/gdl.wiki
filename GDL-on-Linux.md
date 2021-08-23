@@ -33,10 +33,10 @@ At the moment, you can
 Two mains paths : 
 
 ### script:
-`Way 1` using the script `.ci/build_gdl.sh` (assuming you can be _sudo_)
+`Way 1` using the script `scripts/build_gdl.sh` (assuming you can be _sudo_)
 
  -  Assuming you already have a [c++ compiler](https://github.com/gnudatalanguage/gdl/wiki/C----Compilers) , Cmake (version > 3.2), curl or wget, git
- -  Download the gdl code, and run gdl/.ci/build_gdl.sh 2 times:
+ -  Download the gdl code, and run gdl/scripts/build_gdl.sh 2 times:
  - `build_gdl.sh prep` will install the required libraries. (If you are not _sudoer_ you will get a list of libs. your admin. will installed for you.)
  - `build_gdl.sh configure` will run Cmake to prepare the Make file
  - `build_gdl.sh build` will build gdl in `build` and install it in `install`. This is the simplest way.
@@ -50,9 +50,10 @@ mkdir GDL
 cd GDL
 git clone https://github.com/gnudatalanguage/gdl
 cd gdl
-bash .ci/build_gdl.sh prep   <<-- need to be sudo to add set of official packages
-bash .ci/build_gdl.sh configure
-bash .ci/build_gdl.sh build
+./scripts/build_gdl.sh prep   <<-- need to be sudo to add set of official packages
+./scripts/build_gdl.sh configure
+./scripts/build_gdl.sh build
+(./scripts/build_gdl.sh check)
 ```
 
 This efficient and simple way was successfully tested on : Ubuntu 16.04 LTS, 18.04 LTS, 20.04 LTS; Debian 9, 10, Sid; Fedora 28
