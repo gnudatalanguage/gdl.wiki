@@ -9,20 +9,19 @@
 Warning : we try hard to deliver a 1.0.0 version, the code is actively changed, a lot of small or important bugs have been corrected in rc1, rc2, rc3 and in the current Git version ... As long as a 1.0.0 version is not delivered, please consider that most packages
 don't really reflect the current status of the code. It would be better to use the weekly unstable releases !
 
-- Fedora: https://src.fedoraproject.org/rpms/gdl actively maintained.
-- Mageia: https://madb.mageia.org/package/show/application/0/arch/x86_64/name/gnudl 1.0rc3 Excellent!
+- Fedora: https://src.fedoraproject.org/rpms/gdl **actively maintained.**
+- Mageia: https://madb.mageia.org/package/show/application/0/arch/x86_64/name/gnudl **1.0.0**
 - Debian: 
-  - https://packages.debian.org/stable/gnudatalanguage 0.9.9 too OLD
-  - https://packages.debian.org/python3-gdl idem
+  - https://packages.debian.org/stable/gnudatalanguage 0.9.9 (too OLD)
+  - https://packages.debian.org/unstable/gnudatalanguage **1.0.0**
+  - https://packages.debian.org/python3-gdl **1.0.0** in 'unstable'
 - Ubuntu:
-  - http://packages.ubuntu.com/gnudatalanguage 0.9.9 too OLD
-  - https://packages.ubuntu.com/python3-gdl idem
+  - http://packages.ubuntu.com/gnudatalanguage 0.9.9 (too OLD)
+  - https://packages.ubuntu.com/python3-gdl 0.9.9 (too OLD)
 - Gentoo:
-  - https://packages.gentoo.org/packages/dev-lang/gdl a 1.0.0 is available! Yepee!
+  - https://packages.gentoo.org/packages/dev-lang/gdl **1.0.0**
 - Arch:
-  - https://aur.archlinux.org/packages/gnudatalanguage/ 0.9.9 too OLD
-
-SO THESE VERSIONS ARE (MOSTLY) OBSOLETE. This warning will disappear when the above distributions will be in sync. 
+  - https://aur.archlinux.org/packages/gnudatalanguage/ **1.0.0**
 
 At the moment, you can
 -  download the unstable weekly build binaries from https://github.com/gnudatalanguage/gdl/releases/tag/weekly-release, also see [#957](https://github.com/gnudatalanguage/gdl/pull/957)
