@@ -3,3 +3,5 @@
 - In presence of Anaconda (a python installer) ther may be some troubles compiling GDL, see [here](https://github.com/gnudatalanguage/gdl/issues/780#issuecomment-642943543)
 
 - old GCC. It is still possible to compile GDL 1.0 versions (rc1, rc2, rc3) with old GC 4.8 versions (e.g. gcc version 4.8.4 (Ubuntu 4.8.4-2ubuntu1~14.04.4)  but _make check_ show that some numerical functions misbehave. 
+
+- WINDOWS: projections are slow as the 'proj' library is unable to find its proj.db file under Windows, no matter what the PROJ_LIB environment varibale is set. 
