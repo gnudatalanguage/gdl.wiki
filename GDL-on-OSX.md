@@ -18,7 +18,7 @@ Here is a simple solution to enable it permanently:
 `Way 0`
 
 GDL is available from:
-- [Homebrew](https://formulae.brew.sh/formula/gdl#default) thanks @fxcoudert
+- [Homebrew] look for homebrew-science, homebrew's gdl is another thing (Gnome Docking Library)!
 - [Macports](https://www.macports.org/): known as gnudatalanguage, version 1.0.0-rc3 thanks @tenomoto -- version for M1 available
 - [Fink](http://finkproject.org/pdb/package.php/gdl), thanks @Seb 
 
