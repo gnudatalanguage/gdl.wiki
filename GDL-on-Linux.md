@@ -57,9 +57,12 @@ cd gdl
 ./scripts/build_gdl.sh configure
 ./scripts/build_gdl.sh build
 (./scripts/build_gdl.sh check)
+./scripts/build_gdl.sh install  
 ```
 
-This efficient and simple way was successfully tested on : Ubuntu 16.04 LTS, 18.04 LTS, 20.04 LTS; Debian 9, 10, Sid; Fedora 28
+then you should be able to start GDL by : `./install/bin/gdl`
+
+This efficient and simple way was successfully tested on : Ubuntu 16.04 LTS, 18.04 LTS (may have a glitch due to Magicks libs), 20.04 LTS, 22.04 LTS; Debian 9, 10, Sid; Fedora 28
 
 ### cmake:
 
