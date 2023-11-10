@@ -41,7 +41,7 @@ Two mains paths :
  - `build_gdl.sh prep` will install the required libraries. (If you are not _sudoer_ you will get a list of libs. your admin. will installed for you.)
  - `build_gdl.sh configure` will run Cmake to prepare the Make file
  - `build_gdl.sh build` will build gdl in `build`.
- - `build_gdl.sh install`. This is the simplest way.
+ - `build_gdl.sh install`. This is the simplest way to be sure the paths and the links to the libs are OK.
 
 A summary for Ubuntu/Debian (for RH/Fedora, just change apt-get by rpm ...): 
 ```
