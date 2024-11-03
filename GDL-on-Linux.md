@@ -13,8 +13,8 @@ don't really reflect the current status of the code. It would be better to use t
 - Mageia: https://madb.mageia.org/package/show/application/0/arch/x86_64/name/gnudl **1.0.0**
 - Debian: 
   - https://packages.debian.org/stable/gnudatalanguage **1.0.1**
-  - https://packages.debian.org/unstable/gnudatalanguage **1.0.6**
-  - https://packages.debian.org/python3-gdl **1.0.6** in 'unstable'
+  - https://packages.debian.org/unstable/gnudatalanguage **1.1**
+  - https://packages.debian.org/python3-gdl **1.1** in 'unstable'
 - Ubuntu:
   - http://packages.ubuntu.com/gnudatalanguage 1.0.4 in noble
   - https://packages.ubuntu.com/python3-gdl 1.0.4 in noble
