@@ -1,12 +1,10 @@
 ## Download the ```GDL Installer```
 
-- Found in [Weekly builds](https://github.com/gnudatalanguage/gdl/releases/tag/weekly-release)
+- Found in [Weekly builds](https://github.com/gnudatalanguage/gdl/releases/tag/weekly-release) and all our [Releases](https://github.com/gnudatalanguage/gdl/releases)
 
 It will install GDL on your machine automatically. For 64 bit builds, you can also choose whether to install ```GDL Workbench```, an Eclipse-based IDE for GDL (for more information, visit https://github.com/gnudatalanguage/gdlde). 
 
 Do not panic, if the weekly relase has no windows installer, you can still get one using the compilation method below.
-
-**Using the Windows Installer is almost the only way today** to insure modified drivers for the plplot library to be found by the executable. Other installations (such as decribed below) may or not, depending on the history, deliver the correct driver at the correct location, making GDL unstable. As using an installer is normal for normal users, we feel this complex situation is correctly handled for now.
 
 Currently, there are three different types of builds:
 - mini: only includes mandatory libraries to run a very minimal and barely useable GDL.
