@@ -59,4 +59,4 @@ $ gdl/scripts/build_gdl.sh prep_deploy
 ```
 It is recommended to use `gdl/scripts/build_gdl.sh build` (instead of just "make") anytime you download a new version of GDL sources, as the script adds magic of its own.
 
-**IMPORTANT:** You may be able to call directly `$ gdl` once step 2 is done, but this does not mean you'll have a working plplot (hence: graphic outputs) installation. We recommend to always use the installer just made above (`gdl/scripts/build_gdl.sh pack`) to install the new GDL, this in particular will solve the problem of correct plplot graphics driver.
+**IMPORTANT:** You may be able to call directly `$ gdl` once step 2 is done, but we recommend to build and use the installer just made above (`gdl/scripts/build_gdl.sh pack`) to install the new GDL (more windows-like).
