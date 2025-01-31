@@ -1,1 +1,2 @@
 Welcome to the gdl wiki!
+Choose the wiki topic on the right.
