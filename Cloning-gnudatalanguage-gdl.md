@@ -1,4 +1,3 @@
-# Cloning gnudatalanguage/gdl
 
 Do not use the 
 ![image](https://user-images.githubusercontent.com/33936193/213888017-95aab9bf-a0f6-4425-a9f8-b961c79224bc.png)
